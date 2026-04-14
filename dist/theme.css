@@ -1,0 +1,40 @@
+:root {
+  /* Core Shadcn HSL Variables */
+  --background: 0 0% 100%;
+  --foreground: 240 10% 4%;
+  --primary: 243 75% 59%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 160 84% 39%;
+  --secondary-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --muted: 240 6% 10%;
+  --muted-foreground: 240 5% 65%;
+  --accent: 240 6% 10%;
+  --accent-foreground: 0 0% 100%;
+  --border: 240 6% 10%;
+  --input: 240 6% 10%;
+  --ring: 243 75% 59%;
+  --radius: 8px;
+
+  /* FastIntent Native Variables */
+  --fastintent-accent-orange: #f97316;
+  --fastintent-accent-blue: #3b82f6;
+  --fastintent-accent-pink: #ec4899;
+  --fastintent-space-none: 0px;
+  --fastintent-space-xs: 4px;
+  --fastintent-space-sm: 8px;
+  --fastintent-space-md: 16px;
+  --fastintent-space-lg: 32px;
+  --fastintent-space-xl: 64px;
+  --fastintent-space-2xl: 128px;
+  --fastintent-font-sans: 'Inter', sans-serif;
+  --fastintent-font-mono: 'JetBrains Mono', monospace;
+}
+
+.dark {
+  --background: 240 10% 4%;
+  --foreground: 0 0% 100%;
+  --border: 240 4% 16%;
+  --input: 240 4% 16%;
+}
